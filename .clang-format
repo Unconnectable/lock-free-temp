@@ -1,0 +1,23 @@
+BasedOnStyle: Google
+IndentWidth: 2
+ColumnLimit: 80
+AllowShortFunctionsOnASingleLine: Empty
+Standard: c++20
+SortIncludes: true
+IncludeBlocks: Regroup
+FixNamespaceComments: true
+AlignAfterOpenBracket: Align
+# 保持运算符在行尾
+BreakBeforeBinaryOperators: None
+# 强制对齐操作数，有助于在复杂表达式中触发换行
+AlignOperands: AlignAfterOperator
+# 针对 C++20 Concepts 的特殊优化 (如果 clang-format 版本支持)
+BreakBeforeConceptDeclarations: Always
+# 允许在某些情况下强制换行
+AccessModifierOffset: -1
+NamespaceIndentation: None
+DerivePointerAlignment: false
+PointerAlignment: Left
+SpaceAfterTemplateKeyword: true
+SpaceBeforeRangeBasedForLoopColon: true
+
